@@ -333,6 +333,9 @@ class PayoneBlocksSupport extends AbstractPaymentMethodType {
 			'environment'         => $googlePayGateway->get_mode() === 'test' ? 'TEST' : 'PRODUCTION',
 		];
 
+		$applePayGateway         = Plugin::find_gateway( ApplePay::GATEWAY_ID );
+		$data['applePayConfig'] = $applePayGateway instanceof ApplePay ? $applePayGateway->get_script_config() : null;
+
 		$creditCardHtpGateway = $this->getCreditCardHtpGateway();
 		$data['creditCardHtpConfig'] = $creditCardHtpGateway ? $creditCardHtpGateway->get_htp_config() : null;
 
@@ -492,6 +495,10 @@ class PayoneBlocksSupport extends AbstractPaymentMethodType {
 
 		if ( $context->payment_type === GooglePay::GATEWAY_ID ) {
 			$_POST['payone_googlepay_token'] = $data['payone_googlepay_token'];
+		}
+
+		if ( $context->payment_type === ApplePay::GATEWAY_ID ) {
+			$_POST['payone_applepay_token'] = isset( $data['payone_applepay_token'] ) ? $data['payone_applepay_token'] : '';
 		}
 
 		if ( $context->payment_type === PayPalV2Express::GATEWAY_ID ) {

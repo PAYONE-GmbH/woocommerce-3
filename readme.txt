@@ -32,6 +32,7 @@ Accept the most relevant payment methods in your WooCommerce shop with one plugi
 * PayPal and PayPal Express
 * Amazon Pay and Amazon Pay Express
 * Google Pay
+* Apple Pay (without own Apple developer account, set up by PAYONE)
 
 **Bank transfer and direct debit**
 

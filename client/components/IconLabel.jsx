@@ -11,7 +11,7 @@ export default function Label({text, icon}) {
             }}
         >
             <strong>{text}</strong>
-            <img src={icon} alt={text}/>
+            {icon ? <img src={icon} alt={text}/> : null}
         </span>
     );
 }
