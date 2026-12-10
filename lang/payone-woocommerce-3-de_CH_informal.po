@@ -1926,3 +1926,57 @@ msgstr "Automatische Kartentyp-Erkennung"
 #: src/Payone/Gateway/CreditCard.php
 msgid "Detects the card brand from the card number and shows its logo. The customer no longer selects the card type."
 msgstr "Erkennt die Kartenmarke an der Kartennummer und zeigt ihr Logo. Der Kunde muss den Kartentyp nicht mehr auswählen."
+
+#: src/Payone/Gateway/ApplePay.php
+msgid "Apple Pay"
+msgstr "Apple Pay"
+
+#: assets/build/blocks.js:1
+#: client/blocks/applepay/index.jsx
+msgid "PAYONE Apple Pay"
+msgstr "PAYONE Apple Pay"
+
+#: src/Payone/Gateway/ApplePay.php
+msgid "Apple Pay without own Apple developer account (mass enablement): PAYONE creates the Apple Pay session for you. Requires onboarding by PAYONE Merchant Services and the domain verification file provided by PAYONE."
+msgstr "Apple Pay ohne eigenen Apple-Entwickler-Account (Mass Enablement): PAYONE erstellt die Apple-Pay-Sitzung für Sie. Voraussetzung sind das Onboarding durch PAYONE Merchant Services und die Datei zur Domain-Verifizierung von PAYONE."
+
+#: src/Payone/Gateway/ApplePay.php
+msgid "Merchant name"
+msgstr "Händlername"
+
+#: src/Payone/Gateway/ApplePay.php
+msgid "Shown to the customer in the Apple Pay window. Empty: name of the site."
+msgstr "Wird dem Kunden im Apple-Pay-Fenster angezeigt. Leer: Name der Website."
+
+#: src/Payone/Gateway/ApplePay.php
+msgid "Card networks"
+msgstr "Kartennetzwerke"
+
+#: src/Payone/Gateway/ApplePay.php
+msgid "Cards the customer can pay with in Apple Pay. Only select card types that are activated for your PAYONE account. Without card networks Apple Pay is not offered."
+msgstr "Karten, mit denen der Kunde in Apple Pay bezahlen kann. Wählen Sie nur Kartentypen, die für Ihren PAYONE-Account freigeschaltet sind. Ohne Kartennetzwerk wird Apple Pay nicht angeboten."
+
+#: src/Payone/Gateway/ApplePay.php
+msgid "Domain verification file"
+msgstr "Datei zur Domain-Verifizierung"
+
+#. translators: %s: URL of the domain verification file
+#: src/Payone/Gateway/ApplePay.php
+msgid "Paste the content of the domain verification file provided by PAYONE. The shop serves it at %s so that Apple can verify the domain (needs pretty permalinks)."
+msgstr "Fügen Sie den Inhalt der Datei zur Domain-Verifizierung von PAYONE ein. Der Shop stellt sie unter %s bereit, damit Apple die Domain prüfen kann (benötigt sprechende Permalinks)."
+
+#: src/Payone/Gateway/ApplePay.php
+msgid "The domain verification file must be the unchanged text file."
+msgstr "Die Datei zur Domain-Verifizierung muss die unveränderte Textdatei sein."
+
+#: src/Payone/Gateway/ApplePay.php
+msgid "Apple Pay is not available in this browser. Please choose another payment method."
+msgstr "Apple Pay ist in diesem Browser nicht verfügbar. Bitte wählen Sie eine andere Zahlart."
+
+#: src/Payone/Gateway/ApplePay.php
+msgid "The payment with Apple Pay was not completed. Please try again or choose another payment method."
+msgstr "Die Zahlung mit Apple Pay wurde nicht abgeschlossen. Bitte versuchen Sie es erneut oder wählen Sie eine andere Zahlart."
+
+#: src/Payone/Gateway/ApplePay.php
+msgid "Pay with Apple Pay"
+msgstr "Mit Apple Pay bezahlen"

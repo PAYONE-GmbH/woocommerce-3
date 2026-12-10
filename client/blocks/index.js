@@ -29,6 +29,7 @@ import KlarnaSofort from './klarna/sofort';
 import SepaDirectDebit from './sepa';
 import Wero from './wero';
 import GooglePay from './googlepay';
+import ApplePay from './applepay';
 
 registerPaymentMethod(AlipayPaymentMethod);
 registerPaymentMethod(AmazonPay);
@@ -58,3 +59,4 @@ registerPaymentMethod(KlarnaSofort);
 registerPaymentMethod(SepaDirectDebit);
 registerPaymentMethod(Wero);
 registerPaymentMethod(GooglePay);
+registerPaymentMethod(ApplePay);

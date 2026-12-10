@@ -98,7 +98,10 @@ class Plugin {
 			\Payone\Gateway\PayPalV2Express::GATEWAY_ID     => \Payone\Gateway\PayPalV2Express::class,
 			\Payone\Gateway\Wero::GATEWAY_ID                => \Payone\Gateway\Wero::class,
 			\Payone\Gateway\GooglePay::GATEWAY_ID           => \Payone\Gateway\GooglePay::class,
+			\Payone\Gateway\ApplePay::GATEWAY_ID            => \Payone\Gateway\ApplePay::class,
 		];
+
+		\Payone\Gateway\ApplePay::register_hooks();
 
 		foreach ( $gateways as $gateway ) {
 			add_filter( 'woocommerce_payment_gateways', [ $gateway, 'add' ] );
@@ -402,6 +405,13 @@ class Plugin {
 		}
 		if ( $this->is_cart_info_callback() ) {
 			$this->process_cart_info_callback();
+			exit;
+		}
+		if ( isset( $_GET['type'] ) && $_GET['type'] === 'ajax-applepay-session' ) {
+			$gateway = self::find_gateway( \Payone\Gateway\ApplePay::GATEWAY_ID );
+			if ( $gateway ) {
+				$gateway->process_session_callback();
+			}
 			exit;
 		}
 		if ( isset( $_GET['type'] ) && $_GET['type'] === 'ajax-htp-jwt' ) {
