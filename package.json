@@ -36,5 +36,8 @@
         "ts-loader": "^9.5.1",
         "typescript": "^5.7.2",
         "webpack": "^5.97.1"
+    },
+    "overrides": {
+        "websocket-driver": "^0.8.1"
     }
 }
