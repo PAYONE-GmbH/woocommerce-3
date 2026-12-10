@@ -2,7 +2,7 @@
 Contributors: PAYONE
 Tags: woocommerce, payment
 Requires at least: 5.0
-Tested up to: 11.2.1
+Tested up to: 7.1.3
 Stable tag: 2.8.0
 Requires PHP: 7.4.0
 License: MIT
@@ -96,6 +96,25 @@ If you have found anything security related, please contact our technical suppor
 4. Payment method settings in the WooCommerce admin
 
 == Changelog ==
+
+= 2.13.0 =
+
+New Features
+
+* new payment method: Apple Pay for the classic and the block checkout, no own Apple developer account needed (PAYONE creates the merchant session; Apple Pay must be activated for your PAYONE account)
+* Apple Pay: settings for merchant name, card networks (Visa, Mastercard, American Express, girocard) and the domain verification file
+
+Bugfixes
+
+* PHP 8.4: no more deprecation notice when creating refunds
+
+Maintenance
+
+* updated websocket-driver in the build tools (security alerts, shops are not affected)
+* automated checks now run with PHP 7.4 to 8.4
+* tested with
+Wordpress version: 7.1.3
+WooCommerce version: 11.2.1
 
 = 2.12.1 =
 
